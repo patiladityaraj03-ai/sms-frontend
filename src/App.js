@@ -235,7 +235,7 @@ function SubscriptionForm({ getSubscriptions, setView, editingSubscription, setE
                     <div style={inputGroup}><label style={labelStyle}>End Date *</label><input style={inputStyle} type="date" required value={formData.end_date} onChange={(e) => setFormData({...formData, end_date: e.target.value})} /></div>
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
-                    <div style={inputGroup}><label style={labelStyle}>Monthly Cost ($) *</label><input style={inputStyle} type="number" step="0.01" placeholder="0.00" required value={formData.monthly_cost} onChange={(e) => setFormData({...formData, monthly_cost: e.target.value})} /></div>
+                    <div style={inputGroup}><label style={labelStyle}>Monthly Cost *</label><input style={inputStyle} type="number" step="0.01" placeholder="0.00" required value={formData.monthly_cost} onChange={(e) => setFormData({...formData, monthly_cost: e.target.value})} /></div>
                     <div style={inputGroup}><label style={labelStyle}>Status *</label>
                         <select style={inputStyle} value={formData.status} onChange={(e) => setFormData({...formData, status: e.target.value})}>
                             <option value="Active">Active</option>
